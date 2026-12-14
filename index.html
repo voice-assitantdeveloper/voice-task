@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Recording Task</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef2f7;
+      --card: #fff;
+      --ink: #102a43;
+      --mute: #5b6b7e;
+      --line: #d3dce6;
+      --rec: #d7263d;
+      --ok: #1b8a7a;
+      --brand: #243b6b
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --bg: #0e1621;
+        --card: #16212f;
+        --ink: #eaf0f7;
+        --mute: #9aabbd;
+        --line: #2a3a4e;
+        --brand: #8fb0ff;
+        --ok: #3cc4b0
+      }
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px 16px
+    }
+
+    main {
+      width: 100%;
+      max-width: 520px
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin: 0 0 6px;
+      font-weight: 800;
+      letter-spacing: -.02em
+    }
+
+    p {
+      color: var(--mute);
+      line-height: 1.5;
+      margin: 0 0 16px
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: .9rem;
+      margin: 12px 0 4px
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 12px;
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      font: inherit;
+      background: transparent;
+      color: var(--ink)
+    }
+
+    input:focus,
+    select:focus,
+    button:focus-visible {
+      outline: 3px solid var(--brand);
+      outline-offset: 1px
+    }
+
+    .row {
+      display: flex;
+      gap: 12px
+    }
+
+    .row>div {
+      flex: 1
+    }
+
+    button {
+      font: inherit;
+      font-weight: 600;
+      border: 0;
+      border-radius: 12px;
+      padding: 14px 18px;
+      cursor: pointer;
+      background: var(--brand);
+      color: #fff;
+      width: 100%
+    }
+
+    @media (prefers-color-scheme:dark) {
+      button.main {
+        color: #0e1621
+      }
+    }
+
+    button.ghost {
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid var(--line)
+    }
+
+    button:disabled {
+      opacity: .45;
+      cursor: not-allowed
+    }
+
+    .err {
+      color: var(--rec);
+      font-size: .9rem;
+      min-height: 1.2em;
+      margin: 10px 0 0
+    }
+
+    .who {
+      font-size: .85rem;
+      color: var(--mute);
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px
+    }
+
+    .who b {
+      color: var(--ink)
+    }
+
+    .bar {
+      height: 6px;
+      background: var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 22px
+    }
+
+    .bar i {
+      display: block;
+      height: 100%;
+      background: var(--ok);
+      width: 0;
+      transition: width .3s
+    }
+
+    .line {
+      font-size: clamp(1.7rem, 6.5vw, 2.3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -.02em;
+      min-height: 5.2em;
+      display: flex;
+      align-items: center
+    }
+
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin: 10px 0 18px
+    }
+
+    .rec {
+      --lvl: 0;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: var(--rec);
+      padding: 0;
+      position: relative;
+      box-shadow: 0 0 0 calc(6px + var(--lvl)*26px) color-mix(in srgb, var(--rec) 22%, transparent);
+      transition: box-shadow .08s
+    }
+
+    .rec::after {
+      content: "";
+      position: absolute;
+      inset: 32px;
+      background: #fff;
+      border-radius: 50%
+    }
+
+    .rec.on::after {
+      inset: 34px;
+      border-radius: 6px
+    }
+
+    .hint {
+      font-size: .9rem;
+      color: var(--mute);
+      min-height: 1.3em
+    }
+
+    audio {
+      width: 100%
+    }
+
+    .hide {
+      display: none
+    }
+
+    .thanks {
+      text-align: center;
+      padding: 34px 24px;
+      border: 2px solid var(--ok)
+    }
+
+    .thanks h2 {
+      font-size: 2rem;
+      margin: 8px 0;
+      font-weight: 800
+    }
+
+    .thanks .id {
+      display: inline-block;
+      margin: 14px 0;
+      padding: 8px 16px;
+      border: 1.5px dashed var(--ok);
+      border-radius: 10px;
+      font-weight: 600
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      * {
+        transition: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <section id="s-form" class="card">
+      <h1>Voice recording task</h1>
+      <p>Fill in your details, then read out 50 short lines. It takes about 10 minutes. Please sit in a quiet place.</p>
+      <label for="name">Name</label><input id="name" autocomplete="name">
+      <label for="roll">Roll no</label><input id="roll" placeholder="e.g. 21-CS-045">
+      <label for="email">Email</label><input id="email" type="email" autocomplete="email">
+      <div class="row">
+        <div><label for="sem">Semester</label><select id="sem">
+            <option value="">Select</option>
+          </select></div>
+        <div><label for="sec">Section</label><input id="sec" placeholder="A" maxlength="10"></div>
+      </div>
+      <p class="err" id="ferr"></p>
+      <button class="main" id="start">Start recording</button>
+    </section>
+
+    <section id="s-rec" class="hide">
+      <div class="card">
+        <div class="who"><span>Recording as <b id="who"></b></span><span id="count"></span></div>
+        <div class="bar"><i id="prog"></i></div>
+        <div class="line" id="line"></div>
+        <div class="stage">
+          <button class="rec" id="rec" aria-label="Record"></button>
+          <div class="hint" id="hint">Tap the red button and read the line aloud</div>
+          <audio id="player" class="hide" controls></audio>
+        </div>
+        <div class="row">
+          <div><button class="ghost" id="redo" disabled>Record again</button></div>
+          <div><button class="main" id="next" disabled>Save and next</button></div>
+        </div>
+        <p class="err" id="rerr"></p>
+      </div>
+    </section>
+
+    <section id="s-end" class="card thanks hide">
+      <p style="margin:0">All recordings saved</p>
+      <h2 id="tname"></h2>
+      <div class="id" id="troll"></div>
+      <p>Thank you for helping with this project. You can close this page.</p>
+    </section>
+
+  </main>
+  <script>
+    // ====== SET THESE TWO ======
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz8j5SxvGqhopH9yXicqFpKh66q6loLO5ybygGIc0K-C8SvNHjvYQIVsmiqsECT-6zvvQ/exec";
+    const TOKEN = "munshi-7391";
+    // ===========================
+    const PER_GROUP = 2;   // 25 groups x 2 = 50 lines per student
+    const $ = id => document.getElementById(id);
+    for (let i = 1; i <= 8; i++) $("sem").insertAdjacentHTML("beforeend", `<option>${i}</option>`);
+
+    let student, queue = [], idx = 0, blob = null, mime = "", rec, chunks = [], stream, an, raf, t0 = 0;
+    const pending = [];
+    const show = id => ["s-form", "s-rec", "s-end"].forEach(s => $(s).classList.toggle("hide", s !== id));
+    const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+    function save() { try { localStorage.setItem("vc", JSON.stringify({ student, queue, idx })); } catch (e) { } }
+    function load() { try { return JSON.parse(localStorage.getItem("vc")); } catch (e) { return null; } }
+
+    $("start").onclick = async () => {
+      const v = { name: $("name").value.trim(), roll: $("roll").value.trim(), email: $("email").value.trim(), semester: $("sem").value, section: $("sec").value.trim().toUpperCase() };
+      if (!v.name || !v.roll || !v.semester || !v.section) return $("ferr").textContent = "Fill in name, roll no, semester and section.";
+      if (!/^\S+@\S+\.\S+$/.test(v.email)) return $("ferr").textContent = "Enter a valid email address.";
+      if (!navigator.mediaDevices || !window.MediaRecorder) return $("ferr").textContent = "This browser cannot record. Open the link in Chrome.";
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true } }); }
+      catch (e) { return $("ferr").textContent = "Allow microphone access, then tap Start again."; }
+      $("start").disabled = true; $("ferr").textContent = "Loading lines...";
+      try {
+        const all = await (await fetch("commands.json")).json();
+        const by = {}; all.forEach(c => (by[c.g] = by[c.g] || []).push(c));
+        queue = shuffle(Object.values(by).flatMap(g => shuffle(g.slice()).slice(0, PER_GROUP)));
+      } catch (e) { $("start").disabled = false; return $("ferr").textContent = "Could not load the lines. Check your internet and retry."; }
+      student = v; idx = 0; save(); begin();
+    };
+
+    function begin() {
+      $("who").textContent = `${student.name} (${student.roll})`;
+      show("s-rec");
+      if (!stream) navigator.mediaDevices.getUserMedia({ audio: true }).then(s => { stream = s; render(); }).catch(() => $("rerr").textContent = "Microphone blocked. Allow it and reload."); else render();
+    }
+
+    function render() {
+      if (idx >= queue.length) return finish();
+      $("line").textContent = queue[idx].text;
+      $("count").textContent = `${idx + 1} of ${queue.length}`;
+      $("prog").style.width = (idx / queue.length * 100) + "%";
+      blob = null; $("player").classList.add("hide"); $("player").removeAttribute("src");
+      $("next").disabled = $("redo").disabled = true; $("rerr").textContent = "";
+      $("hint").textContent = "Tap the red button and read the line aloud";
+    }
+
+    $("rec").onclick = () => {
+      if (rec && rec.state === "recording") return rec.stop();
+      mime = MediaRecorder.isTypeSupported("audio/webm;codecs=opus") ? "audio/webm" : (MediaRecorder.isTypeSupported("audio/mp4") ? "audio/mp4" : "");
+      chunks = []; rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined); mime = rec.mimeType || mime || "audio/webm";
+      rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+      rec.onstop = () => {
+        cancelAnimationFrame(raf); $("rec").style.setProperty("--lvl", 0); $("rec").classList.remove("on");
+        if (Date.now() - t0 < 700) { $("hint").textContent = "Too short. Tap and read the full line."; return; }
+        blob = new Blob(chunks, { type: mime });
+        $("player").src = URL.createObjectURL(blob); $("player").classList.remove("hide");
+        $("next").disabled = $("redo").disabled = false; $("hint").textContent = "Listen back, then save or record again";
+      };
+      const ctx = new (window.AudioContext || window.webkitAudioContext)(); an = ctx.createAnalyser(); an.fftSize = 256;
+      ctx.createMediaStreamSource(stream).connect(an); const buf = new Uint8Array(an.fftSize);
+      (function tick() { an.getByteTimeDomainData(buf); let m = 0; buf.forEach(b => m = Math.max(m, Math.abs(b - 128))); $("rec").style.setProperty("--lvl", Math.min(1, m / 60)); raf = requestAnimationFrame(tick); })();
+      t0 = Date.now(); rec.start(); $("rec").classList.add("on"); $("hint").textContent = "Recording... tap again to stop";
+      $("player").classList.add("hide"); $("next").disabled = $("redo").disabled = true;
+    };
+
+    $("redo").onclick = () => render();
+    $("next").onclick = () => {
+      const job = { cmd: queue[idx], blob, mime }; pending.push(upload(job));
+      idx++; save(); render();
+    };
+
+    function toB64(b) { return new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(",")[1]); f.readAsDataURL(b); }); }
+    async function upload(job, tries = 4) {
+      const audio = await toB64(job.blob);
+      for (let i = 0; i < tries; i++) {
+        try {
+          const r = await fetch(SCRIPT_URL, { method: "POST", body: JSON.stringify({ token: TOKEN, student, cmd: { id: job.cmd.id, text: job.cmd.text }, mime: job.mime, audio }) });
+          const j = await r.json(); if (j.ok) return true;
+        } catch (e) { }
+        await new Promise(r => setTimeout(r, 1500 * (i + 1)));
+      }
+      throw new Error("upload failed");
+    }
+
+    async function finish() {
+      $("prog").style.width = "100%"; $("hint").textContent = "Saving your last recordings...";
+      $("next").disabled = true;
+      const res = await Promise.allSettled(pending);
+      if (res.some(r => r.status === "rejected")) { $("rerr").textContent = "Some recordings did not upload. Check your internet and reload this page."; return; }
+      localStorage.removeItem("vc"); if (stream) stream.getTracks().forEach(t => t.stop());
+      $("tname").textContent = student.name; $("troll").textContent = "Roll no " + student.roll;
+      show("s-end");
+    }
+
+    const saved = load();
+    if (saved && saved.student && saved.idx < saved.queue.length && saved.idx > 0 && confirm(`Continue as ${saved.student.name}? (${saved.idx} of ${saved.queue.length} done)`)) {
+      ({ student, queue, idx } = saved); begin();
+    }
+  </script>
+</body>
+
+</html>

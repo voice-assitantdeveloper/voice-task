@@ -1,0 +1,1127 @@
+[
+{
+"id": "cmd_0001",
+"g": 0,
+"text": "Ahsan ke naam ki profile banao"
+},
+{
+"id": "cmd_0002",
+"g": 0,
+"text": "Naya customer Waqas add karo"
+},
+{
+"id": "cmd_0003",
+"g": 0,
+"text": "Rafiq ka naya khata kholo"
+},
+{
+"id": "cmd_0004",
+"g": 0,
+"text": "Customer Fahad ka account bana do"
+},
+{
+"id": "cmd_0005",
+"g": 0,
+"text": "Hamza ke liye nayi profile create karo"
+},
+{
+"id": "cmd_0006",
+"g": 0,
+"text": "Naya customer banao naam Hamza"
+},
+{
+"id": "cmd_0007",
+"g": 0,
+"text": "Bilal ko customers mein shamil karo"
+},
+{
+"id": "cmd_0008",
+"g": 0,
+"text": "Asad ka khata open kar do"
+},
+{
+"id": "cmd_0009",
+"g": 0,
+"text": "Mujhe Rafiq ka naya account chahiye"
+},
+{
+"id": "cmd_0010",
+"g": 1,
+"text": "Zain ke khate mein 10 kilo sabun likh do"
+},
+{
+"id": "cmd_0011",
+"g": 1,
+"text": "Usman k khata mn 3 kg sabun add kr do"
+},
+{
+"id": "cmd_0012",
+"g": 1,
+"text": "Rafiq ke naam 50 kilo sabun likho"
+},
+{
+"id": "cmd_0013",
+"g": 1,
+"text": "Kashif ke khate mein 10000 rupay ka biscuit chadha do"
+},
+{
+"id": "cmd_0014",
+"g": 1,
+"text": "Ali ko 3 kilo atta udhaar de do"
+},
+{
+"id": "cmd_0015",
+"g": 1,
+"text": "Waqas ke hisab mein 50 kg sabun daal do"
+},
+{
+"id": "cmd_0016",
+"g": 1,
+"text": "Hamza ke khate mein aik kilo doodh likh do"
+},
+{
+"id": "cmd_0017",
+"g": 1,
+"text": "Hassan ke khate par 15 kilo biscuit chadha do"
+},
+{
+"id": "cmd_0018",
+"g": 1,
+"text": "Khata mein Salman ke naam 500 ka chawal likho"
+},
+{
+"id": "cmd_0019",
+"g": 2,
+"text": "atta ki price 180 se 190 kar do"
+},
+{
+"id": "cmd_0020",
+"g": 2,
+"text": "biscuit ka rate 130 rupay kar do"
+},
+{
+"id": "cmd_0021",
+"g": 2,
+"text": "tel ki qeemat badal kar 330 kar do"
+},
+{
+"id": "cmd_0022",
+"g": 2,
+"text": "doodh ka naya price 150 rakho"
+},
+{
+"id": "cmd_0023",
+"g": 2,
+"text": "daal ki price update karo 330 rupay"
+},
+{
+"id": "cmd_0024",
+"g": 2,
+"text": "atta ka rate 120 se tabdeel karke 130 kar do"
+},
+{
+"id": "cmd_0025",
+"g": 2,
+"text": "tel ki qeemat 70 rupay kar do"
+},
+{
+"id": "cmd_0026",
+"g": 2,
+"text": "Price change karo shampoo ki nayi qeemat 110"
+},
+{
+"id": "cmd_0027",
+"g": 2,
+"text": "sabun ka bhao 260 kar do"
+},
+{
+"id": "cmd_0028",
+"g": 3,
+"text": "Fahad ka pora mahine ka bill bana do"
+},
+{
+"id": "cmd_0029",
+"g": 3,
+"text": "Zain ka bill nikalo"
+},
+{
+"id": "cmd_0030",
+"g": 3,
+"text": "Usman ka hisab kitab bana do"
+},
+{
+"id": "cmd_0031",
+"g": 3,
+"text": "Rafiq ke liye bill generate karo"
+},
+{
+"id": "cmd_0032",
+"g": 3,
+"text": "Hassan ka is mahine ka bill taiyar karo"
+},
+{
+"id": "cmd_0033",
+"g": 3,
+"text": "Rafiq ki bill slip banao"
+},
+{
+"id": "cmd_0034",
+"g": 3,
+"text": "Bill banao Tariq ke naam ka"
+},
+{
+"id": "cmd_0035",
+"g": 3,
+"text": "Kashif ka mukammal bill print karo"
+},
+{
+"id": "cmd_0036",
+"g": 3,
+"text": "Waqas ka monthly bill dikhao"
+},
+{
+"id": "cmd_0037",
+"g": 4,
+"text": "Ali ne 500 jama karwaye"
+},
+{
+"id": "cmd_0038",
+"g": 4,
+"text": "Bilal se 8000 rupay mile"
+},
+{
+"id": "cmd_0039",
+"g": 4,
+"text": "Noman ne 500 rupay ada kiye"
+},
+{
+"id": "cmd_0040",
+"g": 4,
+"text": "Hamza ki taraf se 2000 wasool hue"
+},
+{
+"id": "cmd_0041",
+"g": 4,
+"text": "Rafiq ne aaj 15000 rupay diye"
+},
+{
+"id": "cmd_0042",
+"g": 4,
+"text": "Bilal ka 8000 rupay payment receive karo"
+},
+{
+"id": "cmd_0043",
+"g": 4,
+"text": "Zain se 500 rupay le lo"
+},
+{
+"id": "cmd_0044",
+"g": 4,
+"text": "Ali ne udhaar mein se 10000 wapas kiye"
+},
+{
+"id": "cmd_0045",
+"g": 4,
+"text": "Payment aayi Salman ki 3000 rupay"
+},
+{
+"id": "cmd_0046",
+"g": 5,
+"text": "Stock mein 5 kilo namak add kar do"
+},
+{
+"id": "cmd_0047",
+"g": 5,
+"text": "chawal ka 20 kilo stock barha do"
+},
+{
+"id": "cmd_0048",
+"g": 5,
+"text": "25 kilo biscuit godam mein shamil karo"
+},
+{
+"id": "cmd_0049",
+"g": 5,
+"text": "Naya stock aya 10 kilo chai patti"
+},
+{
+"id": "cmd_0050",
+"g": 5,
+"text": "ghee ka stock 15 kilo se barhao"
+},
+{
+"id": "cmd_0051",
+"g": 5,
+"text": "Dukaan mein 5 kg atta aur daal do"
+},
+{
+"id": "cmd_0052",
+"g": 5,
+"text": "25 kilo biscuit stock mein likh do"
+},
+{
+"id": "cmd_0053",
+"g": 5,
+"text": "biscuit ki 2 kilo maal entry karo"
+},
+{
+"id": "cmd_0054",
+"g": 5,
+"text": "Stock update karo 3 kilo namak aaya hai"
+},
+{
+"id": "cmd_0055",
+"g": 6,
+"text": "Aaj ki total sale kitni hui"
+},
+{
+"id": "cmd_0056",
+"g": 6,
+"text": "Aaj ki sale ki report dikhao"
+},
+{
+"id": "cmd_0057",
+"g": 6,
+"text": "Is hafte ki sale batao"
+},
+{
+"id": "cmd_0058",
+"g": 6,
+"text": "Aaj kitna maal bika"
+},
+{
+"id": "cmd_0059",
+"g": 6,
+"text": "Kal ki sale kitni thi"
+},
+{
+"id": "cmd_0060",
+"g": 6,
+"text": "Is mahine ki total sale batao"
+},
+{
+"id": "cmd_0061",
+"g": 6,
+"text": "Sale report nikalo"
+},
+{
+"id": "cmd_0062",
+"g": 6,
+"text": "Aaj ki bikri ka hisab dikhao"
+},
+{
+"id": "cmd_0063",
+"g": 6,
+"text": "Pichle hafte ki sale ki report do"
+},
+{
+"id": "cmd_0064",
+"g": 7,
+"text": "Sab se zyada udhaar kis customer ka hai"
+},
+{
+"id": "cmd_0065",
+"g": 7,
+"text": "Sab se bada udhaar kis ka hai"
+},
+{
+"id": "cmd_0066",
+"g": 7,
+"text": "Top udhaar walay customers dikhao"
+},
+{
+"id": "cmd_0067",
+"g": 7,
+"text": "Kis ke zimme sab se zyada paise hain"
+},
+{
+"id": "cmd_0068",
+"g": 7,
+"text": "Zyada udhaar walay log batao"
+},
+{
+"id": "cmd_0069",
+"g": 7,
+"text": "Sab se zyada qarz kis par hai"
+},
+{
+"id": "cmd_0070",
+"g": 7,
+"text": "Pehle paanch udhaar walay customers batao"
+},
+{
+"id": "cmd_0071",
+"g": 7,
+"text": "Kon sab se zyada udhaar rakhta hai"
+},
+{
+"id": "cmd_0072",
+"g": 7,
+"text": "Bade udhaar walon ki list dikhao"
+},
+{
+"id": "cmd_0073",
+"g": 8,
+"text": "Fahad ka kitna udhaar hai"
+},
+{
+"id": "cmd_0074",
+"g": 8,
+"text": "Imran ke zimme kitne paise hain"
+},
+{
+"id": "cmd_0075",
+"g": 8,
+"text": "Usman ka balance batao"
+},
+{
+"id": "cmd_0076",
+"g": 8,
+"text": "Tariq se kitne paise lene hain"
+},
+{
+"id": "cmd_0077",
+"g": 8,
+"text": "Hamza ka baqaya kitna hai"
+},
+{
+"id": "cmd_0078",
+"g": 8,
+"text": "Batao Asad ka kitna hisab baqi hai"
+},
+{
+"id": "cmd_0079",
+"g": 8,
+"text": "Hamza ka total udhaar kitna ho gaya"
+},
+{
+"id": "cmd_0080",
+"g": 8,
+"text": "Ahsan par kitna qarz hai"
+},
+{
+"id": "cmd_0081",
+"g": 8,
+"text": "Ali ke khate ka balance check karo"
+},
+{
+"id": "cmd_0082",
+"g": 9,
+"text": "Imran ka khata dikhao"
+},
+{
+"id": "cmd_0083",
+"g": 9,
+"text": "Asad ki profile kholo"
+},
+{
+"id": "cmd_0084",
+"g": 9,
+"text": "Noman ki puri detail dikhao"
+},
+{
+"id": "cmd_0085",
+"g": 9,
+"text": "Bilal ka account dikhao"
+},
+{
+"id": "cmd_0086",
+"g": 9,
+"text": "Tariq ki entries dikhao"
+},
+{
+"id": "cmd_0087",
+"g": 9,
+"text": "Mujhe Salman ka khata dikhao"
+},
+{
+"id": "cmd_0088",
+"g": 9,
+"text": "Noman ka record samne lao"
+},
+{
+"id": "cmd_0089",
+"g": 9,
+"text": "Fahad ke khate ki list dikhao"
+},
+{
+"id": "cmd_0090",
+"g": 9,
+"text": "Imran ki history dikhao"
+},
+{
+"id": "cmd_0091",
+"g": 10,
+"text": "Salman ka naam Ahsan Fateh Pur kar do"
+},
+{
+"id": "cmd_0092",
+"g": 10,
+"text": "Salman ka naam badal kar Bilal Ahmad rakho"
+},
+{
+"id": "cmd_0093",
+"g": 10,
+"text": "Tariq ki jagah naam Asad Iqbal likho"
+},
+{
+"id": "cmd_0094",
+"g": 10,
+"text": "Hamza ka naam tabdeel karo Usman Ali Khan"
+},
+{
+"id": "cmd_0095",
+"g": 10,
+"text": "Customer Salman ka naam Usman Ali Khan kar do"
+},
+{
+"id": "cmd_0096",
+"g": 10,
+"text": "Hassan ko Asad Iqbal ke naam se save karo"
+},
+{
+"id": "cmd_0097",
+"g": 10,
+"text": "Hamza ka naam theek karke Hamza Malik kar do"
+},
+{
+"id": "cmd_0098",
+"g": 10,
+"text": "Zain ke account ka naam Usman Ali Khan rakh do"
+},
+{
+"id": "cmd_0099",
+"g": 10,
+"text": "Naam change karo Salman ki jagah Ahsan Fateh Pur"
+},
+{
+"id": "cmd_0100",
+"g": 11,
+"text": "Imran ka account delete karo"
+},
+{
+"id": "cmd_0101",
+"g": 11,
+"text": "Bilal ka khata khatam kar do"
+},
+{
+"id": "cmd_0102",
+"g": 11,
+"text": "Salman ko list se hata do"
+},
+{
+"id": "cmd_0103",
+"g": 11,
+"text": "Waqas ki profile mita do"
+},
+{
+"id": "cmd_0104",
+"g": 11,
+"text": "Customer Imran ko delete kar do"
+},
+{
+"id": "cmd_0105",
+"g": 11,
+"text": "Tariq ka record hamesha ke liye hata do"
+},
+{
+"id": "cmd_0106",
+"g": 11,
+"text": "Zain ka account band kar do"
+},
+{
+"id": "cmd_0107",
+"g": 11,
+"text": "Usman ko customers se nikal do"
+},
+{
+"id": "cmd_0108",
+"g": 11,
+"text": "Ahsan ka naam list se delete karo"
+},
+{
+"id": "cmd_0109",
+"g": 12,
+"text": "5 kilo daal becho"
+},
+{
+"id": "cmd_0110",
+"g": 12,
+"text": "10 kilo doodh cash mein bech do"
+},
+{
+"id": "cmd_0111",
+"g": 12,
+"text": "Nakad sale 50 kilo daal"
+},
+{
+"id": "cmd_0112",
+"g": 12,
+"text": "15 kg tel abhi bech do"
+},
+{
+"id": "cmd_0113",
+"g": 12,
+"text": "tel 25 kilo cash sale likho"
+},
+{
+"id": "cmd_0114",
+"g": 12,
+"text": "Cash par 15 kilo sabun do"
+},
+{
+"id": "cmd_0115",
+"g": 12,
+"text": "50 kilo shampoo ki sale karo"
+},
+{
+"id": "cmd_0116",
+"g": 12,
+"text": "Aik customer ko 10 kilo daal becho"
+},
+{
+"id": "cmd_0117",
+"g": 12,
+"text": "Naqd 25 kilo biscuit ki bikri likho"
+},
+{
+"id": "cmd_0118",
+"g": 13,
+"text": "Naya product chawal add karo price 100"
+},
+{
+"id": "cmd_0119",
+"g": 13,
+"text": "Nayi cheez biscuit shamil karo qeemat 80"
+},
+{
+"id": "cmd_0120",
+"g": 13,
+"text": "Product list mein namak daalo rate 300"
+},
+{
+"id": "cmd_0121",
+"g": 13,
+"text": "tel naam ka naya product banao price 250"
+},
+{
+"id": "cmd_0122",
+"g": 13,
+"text": "Naya item sabun likho 150 rupay"
+},
+{
+"id": "cmd_0123",
+"g": 13,
+"text": "chai patti ko products mein add karo price 150"
+},
+{
+"id": "cmd_0124",
+"g": 13,
+"text": "Nayi item tel ki qeemat 250 rakh kar add karo"
+},
+{
+"id": "cmd_0125",
+"g": 13,
+"text": "Mere paas naya maal hai shampoo price 80"
+},
+{
+"id": "cmd_0126",
+"g": 13,
+"text": "Product doodh add karo jis ka rate 150 hai"
+},
+{
+"id": "cmd_0127",
+"g": 14,
+"text": "chai patti ka price batao"
+},
+{
+"id": "cmd_0128",
+"g": 14,
+"text": "daal ki qeemat kitni hai"
+},
+{
+"id": "cmd_0129",
+"g": 14,
+"text": "biscuit ka rate kya hai"
+},
+{
+"id": "cmd_0130",
+"g": 14,
+"text": "ghee kitne ka hai"
+},
+{
+"id": "cmd_0131",
+"g": 14,
+"text": "Batao doodh ka bhao kya chal raha hai"
+},
+{
+"id": "cmd_0132",
+"g": 14,
+"text": "atta ki price check karo"
+},
+{
+"id": "cmd_0133",
+"g": 14,
+"text": "tel ka rate bata do"
+},
+{
+"id": "cmd_0134",
+"g": 14,
+"text": "atta ki qeemat dikhao"
+},
+{
+"id": "cmd_0135",
+"g": 14,
+"text": "Mujhe sabun ka price chahiye"
+},
+{
+"id": "cmd_0136",
+"g": 15,
+"text": "doodh ka stock batao"
+},
+{
+"id": "cmd_0137",
+"g": 15,
+"text": "doodh kitna bacha hai"
+},
+{
+"id": "cmd_0138",
+"g": 15,
+"text": "cheeni ka stock check karo"
+},
+{
+"id": "cmd_0139",
+"g": 15,
+"text": "sabun ka kitna maal maujood hai"
+},
+{
+"id": "cmd_0140",
+"g": 15,
+"text": "shampoo ki quantity batao"
+},
+{
+"id": "cmd_0141",
+"g": 15,
+"text": "Dukaan mein shampoo kitni hai"
+},
+{
+"id": "cmd_0142",
+"g": 15,
+"text": "sabun ka baqi stock dikhao"
+},
+{
+"id": "cmd_0143",
+"g": 15,
+"text": "cheeni ka stock kitna reh gaya"
+},
+{
+"id": "cmd_0144",
+"g": 15,
+"text": "Batao namak kitni mojood hai"
+},
+{
+"id": "cmd_0145",
+"g": 16,
+"text": "Kam stock wali cheezein batao"
+},
+{
+"id": "cmd_0146",
+"g": 16,
+"text": "Kon si cheezein khatam hone wali hain"
+},
+{
+"id": "cmd_0147",
+"g": 16,
+"text": "Low stock items dikhao"
+},
+{
+"id": "cmd_0148",
+"g": 16,
+"text": "Jin ka stock kam hai wo dikhao"
+},
+{
+"id": "cmd_0149",
+"g": 16,
+"text": "Kam bacha hua maal batao"
+},
+{
+"id": "cmd_0150",
+"g": 16,
+"text": "Konsa saman kam reh gaya hai"
+},
+{
+"id": "cmd_0151",
+"g": 16,
+"text": "Khatam hone wala maal dikhao"
+},
+{
+"id": "cmd_0152",
+"g": 16,
+"text": "Kam stock ki list nikalo"
+},
+{
+"id": "cmd_0153",
+"g": 16,
+"text": "Kin cheezon ka stock kam hai"
+},
+{
+"id": "cmd_0154",
+"g": 17,
+"text": "Is mahine ka profit batao"
+},
+{
+"id": "cmd_0155",
+"g": 17,
+"text": "Aaj ka munafa kitna hua"
+},
+{
+"id": "cmd_0156",
+"g": 17,
+"text": "Is hafte ka profit dikhao"
+},
+{
+"id": "cmd_0157",
+"g": 17,
+"text": "Profit report nikalo"
+},
+{
+"id": "cmd_0158",
+"g": 17,
+"text": "Is mahine kitna nafa hua"
+},
+{
+"id": "cmd_0159",
+"g": 17,
+"text": "Kal ka profit batao"
+},
+{
+"id": "cmd_0160",
+"g": 17,
+"text": "Total munafa kitna hai"
+},
+{
+"id": "cmd_0161",
+"g": 17,
+"text": "Pichle mahine ka profit dikhao"
+},
+{
+"id": "cmd_0162",
+"g": 17,
+"text": "Mera aaj ka nafa batao"
+},
+{
+"id": "cmd_0163",
+"g": 18,
+"text": "Bijli ka bill 1000 likho"
+},
+{
+"id": "cmd_0164",
+"g": 18,
+"text": "Kharcha 5000 rupay likho"
+},
+{
+"id": "cmd_0165",
+"g": 18,
+"text": "Dukaan ka kiraya 5000 likh do"
+},
+{
+"id": "cmd_0166",
+"g": 18,
+"text": "3000 rupay ka kharcha add karo"
+},
+{
+"id": "cmd_0167",
+"g": 18,
+"text": "Gas ka bill 10000 likho"
+},
+{
+"id": "cmd_0168",
+"g": 18,
+"text": "Mazdoori ke 1000 rupay kharcha likho"
+},
+{
+"id": "cmd_0169",
+"g": 18,
+"text": "Aaj chai pani par 10000 rupay lage"
+},
+{
+"id": "cmd_0170",
+"g": 18,
+"text": "Transport ka kharcha 8000 likho"
+},
+{
+"id": "cmd_0171",
+"g": 18,
+"text": "Paani ka bill 10000 add karo"
+},
+{
+"id": "cmd_0172",
+"g": 19,
+"text": "Naya supplier Khan Traders add karo"
+},
+{
+"id": "cmd_0173",
+"g": 19,
+"text": "Ali Wholesale ko supplier bana do"
+},
+{
+"id": "cmd_0174",
+"g": 19,
+"text": "Supplier list mein Malik Brothers daalo"
+},
+{
+"id": "cmd_0175",
+"g": 19,
+"text": "Noor Traders naam ka naya supplier likho"
+},
+{
+"id": "cmd_0176",
+"g": 19,
+"text": "Nayi party Karim Traders shamil karo"
+},
+{
+"id": "cmd_0177",
+"g": 19,
+"text": "Ali Wholesale ka supplier account kholo"
+},
+{
+"id": "cmd_0178",
+"g": 19,
+"text": "Naya supplier banao Malik Brothers"
+},
+{
+"id": "cmd_0179",
+"g": 19,
+"text": "Ali Wholesale ko suppliers mein save karo"
+},
+{
+"id": "cmd_0180",
+"g": 19,
+"text": "Supplier Karim Traders ko add kar do"
+},
+{
+"id": "cmd_0181",
+"g": 20,
+"text": "Noor Traders se 50 kilo biscuit mangwao"
+},
+{
+"id": "cmd_0182",
+"g": 20,
+"text": "Malik Brothers ko 2 kilo sabun ka order do"
+},
+{
+"id": "cmd_0183",
+"g": 20,
+"text": "Malik Brothers se 5 kg ghee ka maal mangao"
+},
+{
+"id": "cmd_0184",
+"g": 20,
+"text": "Khan Traders ko order likho 25 kilo doodh"
+},
+{
+"id": "cmd_0185",
+"g": 20,
+"text": "Malik Brothers se doodh 5 kilo order karo"
+},
+{
+"id": "cmd_0186",
+"g": 20,
+"text": "5 kilo chai patti Malik Brothers se mangwana hai"
+},
+{
+"id": "cmd_0187",
+"g": 20,
+"text": "Rafiq Traders ko chawal ka order bhej do"
+},
+{
+"id": "cmd_0188",
+"g": 20,
+"text": "Noor Traders se naya namak 5 kilo mangwa lo"
+},
+{
+"id": "cmd_0189",
+"g": 20,
+"text": "Order lagao Malik Brothers se 10 kilo sabun"
+},
+{
+"id": "cmd_0190",
+"g": 21,
+"text": "Rafiq Traders ko 15000 rupay diye"
+},
+{
+"id": "cmd_0191",
+"g": 21,
+"text": "Noor Traders ko 2000 rupay ada karo"
+},
+{
+"id": "cmd_0192",
+"g": 21,
+"text": "Noor Traders ki 1000 rupay payment likho"
+},
+{
+"id": "cmd_0193",
+"g": 21,
+"text": "Malik Brothers ko 2000 bhej do"
+},
+{
+"id": "cmd_0194",
+"g": 21,
+"text": "Karim Traders ka 500 rupay hisab chukta karo"
+},
+{
+"id": "cmd_0195",
+"g": 21,
+"text": "Malik Brothers ko aaj 500 rupay diye hain"
+},
+{
+"id": "cmd_0196",
+"g": 21,
+"text": "15000 rupay Karim Traders ko dene likho"
+},
+{
+"id": "cmd_0197",
+"g": 21,
+"text": "Karim Traders ki taraf 500 rupay ada kiye"
+},
+{
+"id": "cmd_0198",
+"g": 21,
+"text": "Supplier Malik Brothers ko 5000 rupay payment karo"
+},
+{
+"id": "cmd_0199",
+"g": 22,
+"text": "Akhri entry wapas karo"
+},
+{
+"id": "cmd_0200",
+"g": 22,
+"text": "Pichli entry undo karo"
+},
+{
+"id": "cmd_0201",
+"g": 22,
+"text": "Jo abhi likha wo hata do"
+},
+{
+"id": "cmd_0202",
+"g": 22,
+"text": "Akhri kaam undo kar do"
+},
+{
+"id": "cmd_0203",
+"g": 22,
+"text": "Aakhri entry cancel karo"
+},
+{
+"id": "cmd_0204",
+"g": 22,
+"text": "Abhi wali entry wapas le lo"
+},
+{
+"id": "cmd_0205",
+"g": 22,
+"text": "Last entry mita do"
+},
+{
+"id": "cmd_0206",
+"g": 22,
+"text": "Pichla kaam wapas karo"
+},
+{
+"id": "cmd_0207",
+"g": 22,
+"text": "Ghalti ho gayi akhri entry hata do"
+},
+{
+"id": "cmd_0208",
+"g": 23,
+"text": "Madad karo"
+},
+{
+"id": "cmd_0209",
+"g": 23,
+"text": "Mujhe help chahiye"
+},
+{
+"id": "cmd_0210",
+"g": 23,
+"text": "Kya kya kar sakte ho batao"
+},
+{
+"id": "cmd_0211",
+"g": 23,
+"text": "Help dikhao"
+},
+{
+"id": "cmd_0212",
+"g": 23,
+"text": "Mujhe madad chahiye"
+},
+{
+"id": "cmd_0213",
+"g": 23,
+"text": "Mujhe batao tum kya kar sakte ho"
+},
+{
+"id": "cmd_0214",
+"g": 23,
+"text": "Commands ki list dikhao"
+},
+{
+"id": "cmd_0215",
+"g": 23,
+"text": "Kaise use karun batao"
+},
+{
+"id": "cmd_0216",
+"g": 23,
+"text": "Mujhe rasta dikhao"
+},
+{
+"id": "cmd_0217",
+"g": 24,
+"text": "Assalam o alaikum munshi"
+},
+{
+"id": "cmd_0218",
+"g": 24,
+"text": "Salam munshi"
+},
+{
+"id": "cmd_0219",
+"g": 24,
+"text": "Assalam o alaikum kaise ho"
+},
+{
+"id": "cmd_0220",
+"g": 24,
+"text": "Hello munshi"
+},
+{
+"id": "cmd_0221",
+"g": 24,
+"text": "Munshi salam"
+},
+{
+"id": "cmd_0222",
+"g": 24,
+"text": "Aadaab munshi"
+},
+{
+"id": "cmd_0223",
+"g": 24,
+"text": "Kya haal hai munshi"
+},
+{
+"id": "cmd_0224",
+"g": 24,
+"text": "Assalam o alaikum munshi ji"
+},
+{
+"id": "cmd_0225",
+"g": 24,
+"text": "Hi munshi"
+}
+]
